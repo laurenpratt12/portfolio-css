@@ -12,6 +12,7 @@ This is my personal portfolio website, created to introduce myself as a Computer
 * **Skills:** A list of programming languages and web development technologies I have worked with.
 * **Projects:** A collection of projects I have created, including interactive websites, chatbots, and web applications.
 * **Contact:** Links to my LinkedIn, GitHub, and email.
+* **Dark/light mode:** Switch between the default dark palette and a light palette. Your selection is saved in the browser.
 
 ## Technologies Used
 
@@ -19,6 +20,7 @@ This is my personal portfolio website, created to introduce myself as a Computer
 * CSS3
 * Google Fonts
 * Responsive design techniques
+* JavaScript
 
 ## Design
 
