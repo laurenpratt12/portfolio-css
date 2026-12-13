@@ -28,6 +28,7 @@
   --background: #f7f5fa;
   --background-light: #ffffff;
   --card-bg: #f0edf5;
+  --purple: #bfb1e6;
   --text: #292638;
   --text-light: #4b4858;
   --border-color: #d8d3e2;
@@ -93,16 +94,16 @@ a:focus-visible {
 .theme-toggle {
   padding: 9px 14px;
   background-color: var(--background-light);
-  border: 1px solid var(--border-color);
+  border: none;
   border-radius: 8px;
   color: var(--text);
   font: 600 0.85rem var(--font-body);
   cursor: pointer;
-  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .theme-toggle:hover {
-  border-color: var(--light-blue);
+  background-color: var(--card-bg);
 }
 
 .theme-toggle:focus-visible {
@@ -115,9 +116,9 @@ nav {
   margin: 0 8%;
   padding: 12px 20px;
   background-color: var(--background-light);
-  border: 1px solid var(--border-color);
+  border: none;
   border-radius: 14px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.10);
 }
 
 nav ul {
@@ -147,9 +148,21 @@ nav a:hover {
   padding: 75px 20px 65px;
   text-align: center;
   background: radial-gradient(
-    ellipse at top,
-    var(--purple) 0%,
-    var(--background) 75%
+    ellipse 100% 90% at 50% 10%,
+    rgba(118, 152, 179, 0.20) 0%,
+    rgba(95, 91, 129, 0.12) 40%,
+    rgba(95, 91, 129, 0.04) 70%,
+    transparent 100%
+  );
+}
+
+:root[data-theme="light"] .site-header {
+  background: radial-gradient(
+    ellipse 100% 90% at 50% 10%,
+    rgba(118, 152, 179, 0.15) 0%,
+    rgba(130, 81, 107, 0.07) 45%,
+    rgba(130, 81, 107, 0.02) 75%,
+    transparent 100%
   );
 }
 
@@ -161,9 +174,9 @@ nav a:hover {
   width: 150px;
   height: 150px;
   object-fit: cover;
-  border: 4px solid var(--pink);
+  border: none;
   border-radius: 50%;
-  box-shadow: 0 0 30px rgba(234, 191, 203, 0.2);
+  box-shadow: 0 0 25px rgba(234, 191, 203, 0.14);
   transition: transform 0.3s ease;
 }
 
@@ -199,7 +212,7 @@ figcaption {
   margin-top: 12px;
   padding: 8px 16px;
   background-color: rgba(131, 181, 209, 0.12);
-  border: 1px solid var(--light-blue);
+  border: none;
   border-radius: 30px;
   color: var(--text);
   font-size: 0.85rem;
@@ -225,9 +238,9 @@ section {
   margin: 35px 0;
   padding: 35px;
   background-color: var(--background-light);
-  border: 1px solid var(--border-color);
+  border: none;
   border-radius: 18px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
 }
 
 section h2 {
@@ -262,7 +275,7 @@ section p {
 .education article {
   padding: 20px;
   background-color: var(--card-bg);
-  border-left: 4px solid var(--peach);
+  border-left: none;
   border-radius: 8px;
 }
 
@@ -276,6 +289,14 @@ section p {
 .education article p:first-of-type {
   color: var(--light-blue);
   font-weight: 600;
+}
+
+/* About Me */
+.bio > p {
+  max-width: none;
+  padding: 20px;
+  background-color: var(--card-bg);
+  border-radius: 8px;
 }
 
 /* 8. Fun Facts */
@@ -293,15 +314,14 @@ section p {
   min-height: 110px;
   padding: 18px;
   background-color: var(--card-bg);
-  border: 1px solid var(--border-color);
+  border: none;
   border-radius: 12px;
   text-align: center;
-  transition: transform 0.3s ease, border-color 0.3s ease;
+  transition: transform 0.3s ease;
 }
 
 .fun-fact-card:hover {
   transform: translateY(-4px);
-  border-color: var(--pink);
 }
 
 .fun-fact-card h3 {
@@ -321,23 +341,21 @@ section p {
   margin: 35px 0;
 }
 
-/* Matching section sizes */
 .skills-certifications section {
   width: 100%;
   height: 100%;
   min-width: 0;
   margin: 0;
+  border: none;
   border-radius: 0;
   box-shadow: none;
 }
 
-/* Skills section on the left */
 .skills-certifications .skills {
   border-right: none;
   border-radius: 18px 0 0 18px;
 }
 
-/* Certifications section on the right */
 .skills-certifications .certifications {
   border-radius: 0 18px 18px 0;
 }
@@ -354,17 +372,11 @@ section p {
   margin: 5px 6px 5px 0;
   padding: 8px 16px;
   background-color: var(--purple);
-  border: 1px solid var(--pink);
+  border: none;
   border-radius: 8px;
   color: var(--text);
   font-family: var(--font-code);
   font-size: 0.85rem;
-  transition: background-color 0.3s ease, transform 0.3s ease;
-}
-
-.skills li:hover {
-  background-color: var(--blue);
-  transform: translateY(-3px);
 }
 
 /* Certifications list */
@@ -379,17 +391,11 @@ section p {
   margin: 5px 6px 5px 0;
   padding: 8px 12px;
   background-color: var(--purple);
-  border: 1px solid var(--pink);
+  border: none;
   border-radius: 8px;
   color: var(--text);
   font-family: var(--font-code);
   font-size: 0.85rem;
-  transition: background-color 0.3s ease, transform 0.3s ease;
-}
-
-.certifications li:hover {
-  background-color: var(--blue);
-  transform: translateY(-3px);
 }
 
 /* 10. Projects */
@@ -404,21 +410,20 @@ section p {
   vertical-align: top;
   overflow: hidden;
   background-color: var(--card-bg);
-  border: 1px solid var(--border-color);
+  border: none;
   border-radius: 14px;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-  transition: transform 0.3s ease, border-color 0.3s ease;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.10);
+  transition: transform 0.3s ease;
 }
 
 .project-card:hover {
   transform: translateY(-5px);
-  border-color: var(--pink);
 }
 
 .project-file-bar {
   padding: 12px 16px;
   background-color: var(--background);
-  border-bottom: 1px solid var(--border-color);
+  border-bottom: none;
 }
 
 .file-dot {
@@ -468,7 +473,7 @@ section p {
 .project-links {
   margin-top: 20px;
   padding-top: 15px;
-  border-top: 1px solid var(--border-color);
+  border-top: none;
 }
 
 .project-links a {
@@ -500,15 +505,14 @@ section p {
   display: inline-block;
   padding: 9px 15px;
   background-color: var(--card-bg);
-  border: 1px solid var(--blue);
+  border: none;
   border-radius: 8px;
   overflow-wrap: anywhere;
-  transition: background-color 0.3s ease, border-color 0.3s ease;
+  transition: background-color 0.3s ease;
 }
 
 .contact a:hover {
   background-color: var(--purple);
-  border-color: var(--pink);
   color: var(--text);
 }
 
@@ -517,7 +521,7 @@ section p {
   margin-top: 50px;
   padding: 25px 15px;
   background-color: var(--background);
-  border-top: 2px solid var(--purple);
+  border-top: none;
   text-align: center;
 }
 
@@ -563,12 +567,10 @@ section p {
     padding: 24px 20px;
   }
 
-  /* Show Fun Facts in two columns on smaller screens */
   .fun-facts-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  /* Stack Skills and Certifications on mobile */
   .skills-certifications {
     grid-template-columns: 1fr;
     gap: 20px;
@@ -577,7 +579,7 @@ section p {
 
   .skills-certifications .skills,
   .skills-certifications .certifications {
-    border: 1px solid var(--border-color);
+    border: none;
     border-radius: 18px;
   }
 
