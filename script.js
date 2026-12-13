@@ -1,3 +1,4 @@
+// Theme toggle
 const themeToggle = document.querySelector(".theme-toggle");
 const savedTheme = localStorage.getItem("portfolio-theme");
 
@@ -22,14 +23,13 @@ themeToggle.addEventListener("click", () => {
   document.documentElement.dataset.theme = nextTheme;
   localStorage.setItem("portfolio-theme", nextTheme);
   updateThemeToggle();
+});
 
-  // ScrollReveal animations
-
+// ScrollReveal animations
 if (
   !window.matchMedia("(prefers-reduced-motion: reduce)").matches &&
   typeof ScrollReveal !== "undefined"
 ) {
-
   // Set the default animation settings
   const reveal = ScrollReveal({
     distance: "30px",
@@ -46,6 +46,12 @@ if (
 
   // Animate the Education section
   reveal.reveal(".education", {
+    origin: "bottom",
+    delay: 100
+  });
+
+  // Animate the Fun Facts section
+  reveal.reveal(".fun-facts", {
     origin: "bottom",
     delay: 100
   });
@@ -68,4 +74,3 @@ if (
     delay: 100
   });
 }
-});
