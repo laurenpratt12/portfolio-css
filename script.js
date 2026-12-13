@@ -56,8 +56,8 @@ if (
     delay: 100
   });
 
-  // Animate the Skills section
-  reveal.reveal(".skills", {
+  // Animate the Skills and Certifications sections
+  reveal.reveal(".skills-certifications", {
     origin: "bottom",
     delay: 100
   });
