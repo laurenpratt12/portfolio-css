@@ -1,4 +1,3 @@
-
 /* 1. CSS custom properties (variables) */
 :root {
   --peach: #ECBEB4;
@@ -71,6 +70,22 @@ a:hover {
 a:focus-visible {
   outline: 2px solid var(--light-blue);
   outline-offset: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 1000;
+  padding: 10px 14px;
+  transform: translateY(-150%);
+  background-color: var(--background-light);
+  color: var(--text);
+  border-radius: 8px;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
 }
 
 /* 3. Personal brand and theme toggle */
@@ -594,7 +609,125 @@ section p {
   }
 }
 
-/* 14. Respect reduced-motion preferences */
+/* 14. Tablet layout */
+@media (min-width: 701px) and (max-width: 1024px) {
+  .site-controls,
+  nav {
+    margin-left: 5%;
+    margin-right: 5%;
+  }
+
+  main {
+    padding: 18px 24px;
+  }
+
+  section {
+    padding: 30px;
+  }
+
+  .fun-facts-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+  }
+
+  .project-card {
+    width: calc(50% - 14px);
+  }
+}
+
+/* 15. Small phones */
+@media (max-width: 480px) {
+  .site-controls {
+    margin: 0 18px;
+  }
+
+  .personal-brand {
+    font-size: 1.5rem;
+  }
+
+  .theme-toggle {
+    padding: 8px 11px;
+    font-size: 0.8rem;
+  }
+
+  nav {
+    margin: 0 18px;
+    padding: 10px;
+  }
+
+  nav li {
+    margin: 5px 6px;
+  }
+
+  nav a {
+    font-size: 0.82rem;
+  }
+
+  .site-header {
+    padding: 42px 16px;
+  }
+
+  .avatar {
+    width: 125px;
+    height: 125px;
+  }
+
+  .site-title {
+    font-size: clamp(2.2rem, 12vw, 3rem);
+    letter-spacing: -1.5px;
+  }
+
+  .site-tagline {
+    font-size: 0.95rem;
+  }
+
+  .site-status {
+    padding: 8px 12px;
+    font-size: 0.78rem;
+  }
+
+  main {
+    padding: 10px;
+  }
+
+  section {
+    margin: 18px 0;
+    padding: 22px 16px;
+    border-radius: 14px;
+  }
+
+  section h2 {
+    font-size: 1.5rem;
+  }
+
+  .bio > p,
+  .education article {
+    padding: 16px;
+  }
+
+  .fun-facts-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .fun-fact-card {
+    min-height: 85px;
+  }
+
+  .skills-certifications {
+    gap: 14px;
+  }
+
+  .project-body {
+    padding: 18px;
+  }
+
+  .project-links a {
+    margin-right: 8px;
+  }
+}
+
+/* 16. Respect reduced-motion preferences */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -605,5 +738,144 @@ section p {
   *::after {
     transition: none !important;
     animation: none !important;
+  }
+}
+
+/* 17. Project case studies */
+.case-study-header {
+  padding: 55px 20px 35px;
+  text-align: center;
+  background: radial-gradient(
+    ellipse 100% 90% at 50% 10%,
+    rgba(118, 152, 179, 0.16) 0%,
+    rgba(95, 91, 129, 0.08) 45%,
+    transparent 100%
+  );
+}
+
+.case-study-header p {
+  max-width: 720px;
+  margin: 12px auto;
+}
+
+.case-study-header .case-study-kicker {
+  color: var(--peach);
+  font-family: var(--font-code);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.case-study-main {
+  max-width: 900px;
+}
+
+.case-study-main section {
+  margin: 24px 0;
+}
+
+.case-study-lead {
+  font-size: 1.05rem;
+}
+
+.case-study-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 22px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.case-study-meta li,
+.case-study-tag {
+  padding: 6px 11px;
+  background-color: var(--purple);
+  border-radius: 7px;
+  color: var(--text);
+  font-family: var(--font-code);
+  font-size: 0.78rem;
+}
+
+.case-study-content h3 {
+  margin-top: 24px;
+  color: var(--text);
+  font-family: var(--font-heading);
+}
+
+.case-study-content ul {
+  padding-left: 22px;
+  color: var(--text-light);
+}
+
+.case-study-content li {
+  margin: 8px 0;
+}
+
+.case-study-figure {
+  margin: 22px 0;
+  padding: 12px;
+  background-color: var(--card-bg);
+  border-radius: 12px;
+}
+
+.case-study-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.case-study-figure figcaption {
+  margin: 10px 4px 2px;
+  color: var(--text-light);
+  font-size: 0.82rem;
+}
+
+.case-study-note {
+  padding: 16px 18px;
+  background-color: var(--card-bg);
+  border-radius: 10px;
+}
+
+.case-study-back {
+  display: inline-block;
+  margin: 12px 0 28px;
+  font-weight: 600;
+}
+
+.case-study-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.case-study-actions a {
+  display: inline-block;
+  padding: 9px 14px;
+  background-color: var(--card-bg);
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+@media (max-width: 700px) {
+  .case-study-header {
+    padding: 42px 18px 28px;
+  }
+
+  .case-study-main {
+    padding: 12px 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .case-study-main section {
+    padding: 20px 16px;
+  }
+
+  .case-study-meta {
+    gap: 7px;
   }
 }
