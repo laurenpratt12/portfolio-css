@@ -3,13 +3,15 @@
 
 ## Overview
 
-This is my personal portfolio website, created to introduce myself as a Computer Science student at Michigan State University and showcase my programming skills and projects. The website includes information about my background, education, technical skills, projects, and contact information.
+This is my personal portfolio website, created to introduce myself as a Computer Science student at Michigan State University and showcase my programming skills and projects. The website includes information about me, education, fun facts, technical skills, certifications, projects, and contact information.
 
 ## Features
 
 * **About Me:** An introduction to my background and interests in computer science, web development, and software engineering.
 * **Education:** Information about my studies at Michigan State University.
-* **Skills:** A list of programming languages and web development technologies I have worked with.
+* **Fun Facts:** A few fun facts about me outside of coding.
+* **Skills:** A list of programming languages and different technologies I have worked with.
+* **Certifications:** A short list of certifications I've gotten.
 * **Projects:** A collection of projects I have created, including interactive websites, chatbots, and web applications.
 * **Contact:** Links to my LinkedIn, GitHub, and email.
 * **Dark/light mode:** Switch between the default dark palette and a light palette. Your selection is saved in the browser.
@@ -24,11 +26,10 @@ This is my personal portfolio website, created to introduce myself as a Computer
 
 ## Design
 
-The portfolio uses a personalized color palette featuring peach (`#ECBEB4`), blush pink (`#EABFCB`), muted purple (`#726E97`), dusty blue (`#7698B3`), and light blue (`#83B5D1`).
+The portfolio uses a personalized color palette featuring peach (`#ECBEB4`), blush pink (`#EABFCB`), purple (`#5f5b81`), dusty blue (`#7698B3`), and light blue (`#83B5D1`).
 
 The design includes rounded corners, subtle shadows, hover effects, and custom fonts to create a modern and consistent look. Space Grotesk is used for headings, Inter for body text, and JetBrains Mono for technology labels.
 
-The layout uses CSS styling without Flexbox or CSS Grid.
 
 ## Featured Projects
 
