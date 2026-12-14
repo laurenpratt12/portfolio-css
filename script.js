@@ -25,6 +25,7 @@ themeToggle.addEventListener("click", () => {
   updateThemeToggle();
 });
 
+
 // ScrollReveal animations
 if (
   !window.matchMedia("(prefers-reduced-motion: reduce)").matches &&
@@ -70,6 +71,24 @@ if (
 
   // Animate the Contact section
   reveal.reveal(".contact", {
+    origin: "bottom",
+    delay: 100
+  });
+
+  // Animate the NASA and Water Rescue case-study sections
+  reveal.reveal(".case-study-content", {
+    origin: "bottom",
+    interval: 150
+  });
+
+  // Animate the case-study headers
+  reveal.reveal(".case-study-header", {
+    origin: "bottom",
+    delay: 100
+  });
+
+  // Animate the case-study project links
+  reveal.reveal(".case-study-actions", {
     origin: "bottom",
     delay: 100
   });
