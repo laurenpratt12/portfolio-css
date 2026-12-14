@@ -73,7 +73,7 @@ Each case study provides more detail about the project beyond the short descript
 
 The portfolio is published using Netlify.
 
-The case-study pages can also be opened directly through their HTML files in the project repository or by selecting the corresponding project links on the main portfolio page.
+The case-study pages can also be opened by selecting the corresponding project links on the main portfolio page.
 
 ## Future Improvements
 
